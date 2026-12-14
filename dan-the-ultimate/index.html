@@ -1,0 +1,2218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KENYA CBA DIGITAL SCHEMES PORTAL | DAN THE ULTIMATE SYSTEM</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            kenyaBlack: '#0B0B0B',
+            kenyaRed: '#BB0000',
+            kenyaGreen: '#006600',
+            kenyaGold: '#D4AF37',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    /* Official Kenyan Flag Horizontal Stripes (Black, White, Red, White, Green) */
+    .kenya-flag-strip {
+      background: linear-gradient(
+        180deg,
+        #0b0b0b 0%,
+        #0b0b0b 27%,
+        #ffffff 27%,
+        #ffffff 32%,
+        #bb0000 32%,
+        #bb0000 68%,
+        #ffffff 68%,
+        #ffffff 73%,
+        #006600 73%,
+        #006600 100%
+      );
+    }
+
+    /* Seamless Single-Line Endless Right-to-Left Marquee */
+    @keyframes marqueeRightToLeft {
+      0% {
+        transform: translate3d(0, 0, 0);
+      }
+      100% {
+        transform: translate3d(-50%, 0, 0);
+      }
+    }
+
+    .animate-marquee-rtl {
+      display: flex;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      width: max-content;
+      will-change: transform;
+      animation: marqueeRightToLeft 30s linear infinite;
+    }
+
+    .animate-marquee-rtl > div {
+      display: inline-flex;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .kenya-flag-strip:hover .animate-marquee-rtl {
+      animation-play-state: paused;
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+
+    .modal-backdrop {
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased min-h-screen flex flex-col selection:bg-emerald-700 selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY TOP SECTION: KENYAN FLAG STRIP & HEADER WITH GOLDEN-POST FLAG  -->
+  <!-- ===================================================================== -->
+  <div class="sticky top-0 z-[1000] w-full shadow-2xl bg-slate-950" style="position: sticky; top: 0; z-index: 1000;">
+    <!-- ===================================================================== -->
+    <!-- 1. ENDLESS SINGLE-LINE ALL-CAPS KENYAN FLAG STRIP                     -->
+    <!-- ===================================================================== -->
+    <div class="w-full kenya-flag-strip border-b-2 border-amber-500 shadow-md overflow-hidden py-2 select-none" role="region" aria-label="Kenyan System Strip">
+      <div class="animate-marquee-rtl items-center">
+        <!-- Track 1 -->
+        <div class="inline-flex items-center space-x-8 px-6 whitespace-nowrap uppercase">
+          <span class="inline-flex items-center gap-2.5 bg-black/90 text-white px-4 py-1.5 rounded-full border border-amber-400 shadow font-display font-extrabold tracking-wider text-xs sm:text-sm whitespace-nowrap uppercase">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></span>
+            <span class="text-amber-300">KENYA CBA DIGITAL SCHEMES PORTAL</span>
+            <span class="text-slate-400">—</span>
+            <span class="text-amber-400">POWERED BY DAN THE ULTIMATE SYSTEM</span>
+            <span class="text-slate-400">—</span>
+            <span>PRIMARY HUB (GRADES 1–6) &amp; JUNIOR SCHOOL HUB (GRADES 7–9)</span>
+          </span>
+          <span class="inline-flex items-center gap-2 bg-white/95 text-slate-950 px-4 py-1.5 rounded-full font-extrabold text-xs sm:text-sm tracking-wider shadow whitespace-nowrap uppercase">
+            <i class="fa-solid fa-graduation-cap text-red-700"></i>
+            <span>AUTHENTIC CBA SCHEMES OF WORK • 2026 – 2050</span>
+          </span>
+        </div>
+
+        <!-- Track 2 (Exact Duplicate for Endless Flow) -->
+        <div class="inline-flex items-center space-x-8 px-6 whitespace-nowrap uppercase" aria-hidden="true">
+          <span class="inline-flex items-center gap-2.5 bg-black/90 text-white px-4 py-1.5 rounded-full border border-amber-400 shadow font-display font-extrabold tracking-wider text-xs sm:text-sm whitespace-nowrap uppercase">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping flex-shrink-0"></span>
+            <span class="text-amber-300">KENYA CBA DIGITAL SCHEMES PORTAL</span>
+            <span class="text-slate-400">—</span>
+            <span class="text-amber-400">POWERED BY DAN THE ULTIMATE SYSTEM</span>
+            <span class="text-slate-400">—</span>
+            <span>PRIMARY HUB (GRADES 1–6) &amp; JUNIOR SCHOOL HUB (GRADES 7–9)</span>
+          </span>
+          <span class="inline-flex items-center gap-2 bg-white/95 text-slate-950 px-4 py-1.5 rounded-full font-extrabold text-xs sm:text-sm tracking-wider shadow whitespace-nowrap uppercase">
+            <i class="fa-solid fa-graduation-cap text-red-700"></i>
+            <span>AUTHENTIC CBA SCHEMES OF WORK • 2026 – 2050</span>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- 2. CLEAN ORIGINAL HEADER WITH KENYAN FLAG ON GOLDEN POST AT TOP-RIGHT -->
+    <!-- ===================================================================== -->
+    <header class="bg-slate-950 text-white border-b border-slate-800 shadow-xl relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-5">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <!-- Left: Owner Branding & Portal Navigation Buttons -->
+          <div class="space-y-3 flex-grow">
+            <div class="flex items-center gap-3.5">
+              <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 via-yellow-500 to-amber-700 p-0.5 shadow-lg shadow-amber-500/20 flex-shrink-0">
+                <div class="w-full h-full bg-slate-950 rounded-[14px] flex items-center justify-center">
+                  <i class="fa-solid fa-crown text-amber-400 text-xl"></i>
+                </div>
+              </div>
+              <div>
+                <div class="flex items-center gap-2 flex-wrap">
+                  <h1 class="font-display font-extrabold text-lg sm:text-2xl tracking-tight text-white uppercase">
+                    KENYA CBA DIGITAL SCHEMES PORTAL
+                  </h1>
+                  <span class="px-2.5 py-0.5 text-[11px] font-extrabold uppercase tracking-wider rounded-md bg-emerald-600/25 text-emerald-300 border border-emerald-500/40">
+                    CBA 2026–2050
+                  </span>
+                </div>
+                <p class="text-xs sm:text-sm text-amber-400 font-extrabold tracking-wide mt-0.5 uppercase">
+                  OWNER: <span class="text-white">DAN THE ULTIMATE SYSTEM</span>
+                </p>
+              </div>
+            </div>
+
+            <!-- Active Portals Quick Action Row -->
+            <div class="flex flex-wrap items-center gap-2.5 pt-1">
+              <button
+                type="button"
+                onclick="openUploadModal()"
+                class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-green-700 hover:from-emerald-500 hover:to-green-600 text-white shadow-lg shadow-emerald-600/25 cursor-pointer active:scale-95"
+              >
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <span>Owner Upload Portal</span>
+              </button>
+              <button
+                type="button"
+                onclick="scrollToClientPortal()"
+                class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold transition-all flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-white border border-slate-700 cursor-pointer active:scale-95"
+              >
+                <i class="fa-solid fa-download text-emerald-400"></i>
+                <span>Client Download Portal</span>
+              </button>
+              <!-- Live Counters -->
+              <div class="flex items-center gap-2 pl-1">
+                <span class="px-3 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-bold text-slate-300">
+                  Schemes: <strong id="statTotalSchemes" class="text-white font-extrabold">0</strong>
+                </span>
+                <span class="px-3 py-2 rounded-xl bg-white/5 border border-white/10 text-xs font-bold text-slate-300">
+                  Downloads: <strong id="statTotalDownloads" class="text-emerald-400 font-extrabold">0</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- TOP-RIGHT CORNER: LIVE ANIMATED KENYAN NATIONAL FLAG HOSTED ON A GOLDEN POST -->
+          <div class="self-end lg:self-auto flex-shrink-0">
+            <div
+              id="flagCanvasContainer"
+              onclick="boostWindGust()"
+              title="Kenyan National Flag Hosted on Golden Post — Click to send wind"
+              class="w-52 sm:w-64 md:w-72 h-32 sm:h-36 rounded-2xl bg-gradient-to-b from-sky-900/80 via-slate-900 to-emerald-950/90 border-2 border-amber-400/70 shadow-2xl relative overflow-hidden cursor-pointer group"
+            >
+              <canvas id="kenyaFlagCanvas" class="w-full h-full block"></canvas>
+              <div class="absolute bottom-1.5 right-2 flex items-center gap-1.5 bg-black/70 px-2 py-0.5 rounded-md border border-amber-400/40 pointer-events-none">
+                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span class="text-[10px] font-extrabold uppercase tracking-wider text-amber-300">KENYA FLAG</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 3. MAIN WORKSPACE: PRIMARY HUB (1-6) & JUNIOR SCHOOL HUB (7-9)        -->
+  <!-- ===================================================================== -->
+  <main class="flex-grow max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-7 space-y-7">
+
+    <!-- Dual Curriculum Hubs Selector -->
+    <section aria-label="Curriculum Hubs">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3.5">
+        <h2 class="font-display font-extrabold text-lg sm:text-xl text-slate-900 uppercase tracking-tight">
+          Select CBA Curriculum Hub
+        </h2>
+        <button
+          type="button"
+          onclick="resetAllFilters()"
+          class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-slate-200/80 hover:bg-slate-300 text-slate-800 transition flex items-center gap-1.5 cursor-pointer"
+        >
+          <i class="fa-solid fa-rotate-left"></i> Reset Filters
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <!-- PRIMARY SCHOOL HUB (GRADES 1 TO 6) -->
+        <button
+          id="hubPrimaryCard"
+          type="button"
+          onclick="selectHub('primary')"
+          class="text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-sm hover:shadow-xl cursor-pointer border-emerald-600 ring-4 ring-emerald-600/10"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-emerald-600/25 group-hover:scale-105 transition">
+                <i class="fa-solid fa-children"></i>
+              </div>
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-emerald-100 text-emerald-800 mb-1">
+                  Lower &amp; Upper Primary
+                </span>
+                <h3 class="font-display font-extrabold text-xl text-slate-900">
+                  Primary School Hub
+                </h3>
+                <p class="text-sm font-semibold text-emerald-700">
+                  Grades 1 up to 6 (CBA)
+                </p>
+              </div>
+            </div>
+            <div class="text-right">
+              <span id="hubPrimaryBadgeCount" class="inline-flex items-center justify-center px-3 py-1 rounded-full text-xs font-extrabold bg-slate-900 text-white">
+                0 Schemes
+              </span>
+              <div id="hubPrimaryActiveIndicator" class="mt-2 text-xs font-bold text-emerald-600 flex items-center justify-end gap-1">
+                <i class="fa-solid fa-circle-check"></i> Active Hub
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 1</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 2</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 3</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 4</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 5</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 6</span>
+          </div>
+        </button>
+
+        <!-- JUNIOR SCHOOL HUB (GRADES 7 TO 9) -->
+        <button
+          id="hubJuniorCard"
+          type="button"
+          onclick="selectHub('junior')"
+          class="text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-sm hover:shadow-xl cursor-pointer border-slate-200 hover:border-red-600/60"
+        >
+          <div class="flex items-start justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <div class="w-14 h-14 rounded-2xl bg-red-700 text-white flex items-center justify-center text-2xl shadow-lg shadow-red-700/25 group-hover:scale-105 transition">
+                <i class="fa-solid fa-flask-vial"></i>
+              </div>
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-full text-[11px] font-extrabold uppercase tracking-wider bg-red-100 text-red-800 mb-1">
+                  Junior Secondary (JSS)
+                </span>
+                <h3 class="font-display font-extrabold text-xl text-slate-900">
+                  Junior School Hub
+                </h3>
+                <p class="text-sm font-semibold text-red-700">
+                  Grades 7 up to 9 (CBA)
+                </p>
+              </div>
+            </div>
+            <div class="text-right">
+              <span id="hubJuniorBadgeCount" class="inline-flex items-center justify-center px-3 py-1 rounded-full text-xs font-extrabold bg-slate-900 text-white">
+                0 Schemes
+              </span>
+              <div id="hubJuniorActiveIndicator" class="mt-2 text-xs font-bold text-slate-400 flex items-center justify-end gap-1">
+                <span>Open Hub</span> <i class="fa-solid fa-arrow-right"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3.5 border-t border-slate-100 flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 7</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 8</span>
+            <span class="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-700 text-xs font-semibold">Grade 9</span>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- Interactive Grade Portals -->
+    <section class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm" aria-label="Grade Portals">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <h3 id="gradePortalHeading" class="font-display font-extrabold text-base sm:text-lg text-slate-900">
+          Primary Hub Grade Portals (Grades 1 – 6)
+        </h3>
+        <button
+          type="button"
+          onclick="openUploadModalWithPreset()"
+          class="px-4 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-xs font-extrabold flex items-center gap-2 transition cursor-pointer"
+        >
+          <i class="fa-solid fa-plus text-amber-400"></i>
+          <span>Upload Scheme Here</span>
+        </button>
+      </div>
+
+      <div id="gradePortalsGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3">
+        <!-- Populated dynamically -->
+      </div>
+    </section>
+
+    <!-- Client Download Portal & Filter Bar -->
+    <section id="clientDownloadSection" class="bg-white rounded-3xl border border-slate-200 p-5 sm:p-6 shadow-sm space-y-5" aria-label="Client Download Portal">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+        <div>
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-600"></span>
+            <h3 class="font-display font-extrabold text-base sm:text-lg text-slate-900">
+              Client Download Portal
+            </h3>
+            <span class="px-2.5 py-0.5 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-extrabold">
+              M-Pesa: 0721893474
+            </span>
+          </div>
+          <p id="activeFilterSummary" class="text-xs text-slate-500 mt-1 font-medium">
+            Showing: Primary School Hub • All Grades • All Subjects • All Years (2026–2050)
+          </p>
+        </div>
+
+        <!-- Search, Year (2026–2050) & Term Filters -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 flex-wrap">
+          <div class="relative flex-grow sm:w-52">
+            <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            <input
+              id="searchSchemesInput"
+              type="text"
+              oninput="handleSearchInput(this.value)"
+              placeholder="Search scheme..."
+              class="w-full pl-9 pr-4 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-600 bg-slate-50"
+            />
+          </div>
+
+          <!-- Academic Year Filter Dropdown (2026 up to 2050) -->
+          <select
+            id="yearFilterSelect"
+            onchange="selectYear(this.value)"
+            aria-label="Academic Year 2026 to 2050"
+            class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-800 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600 cursor-pointer"
+          >
+            <!-- Populated 2026 to 2050 -->
+          </select>
+
+          <select
+            id="termFilterSelect"
+            onchange="selectTerm(this.value)"
+            aria-label="School Term"
+            class="px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-800 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600 cursor-pointer"
+          >
+            <option value="ALL">All Terms</option>
+            <option value="Term 1">Term 1</option>
+            <option value="Term 2">Term 2</option>
+            <option value="Term 3">Term 3</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Clickable CBA Subjects / Learning Areas -->
+      <div id="learningAreasContainer" class="flex flex-wrap gap-2">
+        <!-- Populated dynamically -->
+      </div>
+
+      <!-- Uploaded Schemes Grid / Clean Empty State -->
+      <div id="schemesListContainer" class="pt-1">
+        <!-- Starts empty (0 schemes) until owner uploads -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 4. CLEAN FOOTER                                                       -->
+  <!-- ===================================================================== -->
+  <footer class="bg-slate-950 text-slate-400 border-t border-slate-800 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <div class="text-white font-display font-extrabold text-sm tracking-wide uppercase">
+          KENYA CBA DIGITAL SCHEMES PORTAL
+        </div>
+        <div class="text-xs text-amber-400 font-bold mt-0.5 uppercase">
+          OWNER: DAN THE ULTIMATE SYSTEM
+        </div>
+      </div>
+
+      <button
+        type="button"
+        onclick="openUploadModal()"
+        class="px-4 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white text-xs font-extrabold transition cursor-pointer"
+      >
+        + Upload Scheme
+      </button>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- 5. OWNER UPLOAD PORTAL MODAL (OWNER-EDITABLE COST PER SCHEME IN KES)  -->
+  <!-- ===================================================================== -->
+  <div id="uploadModal" class="fixed inset-0 z-[1100] hidden items-center justify-center p-4 bg-slate-950/75 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="uploadModalTitle">
+    <div class="bg-white w-full max-w-lg rounded-3xl shadow-2xl border border-slate-200 overflow-hidden max-h-[92vh] flex flex-col">
+      <!-- Modal Header -->
+      <div class="bg-slate-950 text-white px-6 py-4 flex items-center justify-between border-b border-slate-800">
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-xl bg-emerald-600 flex items-center justify-center text-white">
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+          </div>
+          <h3 id="uploadModalTitle" class="font-display font-extrabold text-base uppercase tracking-wide">
+            Upload Customized Scheme
+          </h3>
+        </div>
+        <button type="button" onclick="closeUploadModal()" class="w-8 h-8 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition cursor-pointer" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <!-- Purely Essential Fields Form -->
+      <form id="schemeUploadForm" onsubmit="handleSchemeUploadSubmit(event)" class="p-6 overflow-y-auto space-y-4">
+        <!-- Hub & Grade -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="uploadHubSelect" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Hub *
+            </label>
+            <select
+              id="uploadHubSelect"
+              required
+              onchange="syncUploadFormGradesAndSubjects()"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            >
+              <option value="primary">Primary Hub (Grades 1–6)</option>
+              <option value="junior">Junior School Hub (Grades 7–9)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="uploadGradeSelect" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Grade *
+            </label>
+            <select
+              id="uploadGradeSelect"
+              required
+              onchange="syncUploadFormSubjectsOnly()"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            >
+              <!-- Populated dynamically -->
+            </select>
+          </div>
+        </div>
+
+        <!-- Subject / Learning Area -->
+        <div>
+          <label for="uploadSubjectSelect" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+            Subject / Learning Area *
+          </label>
+          <select
+            id="uploadSubjectSelect"
+            required
+            class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+          >
+            <!-- Populated dynamically -->
+          </select>
+        </div>
+
+        <!-- Term & Academic Year (2026–2050) -->
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label for="uploadTermSelect" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Term *
+            </label>
+            <select
+              id="uploadTermSelect"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-semibold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            >
+              <option value="Term 1">Term 1</option>
+              <option value="Term 2">Term 2</option>
+              <option value="Term 3">Term 3</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="uploadYearInput" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Year (2026–2050) *
+            </label>
+            <select
+              id="uploadYearInput"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-bold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600 cursor-pointer"
+            >
+              <!-- Populated dynamically 2026 to 2050 -->
+            </select>
+          </div>
+        </div>
+
+        <!-- Owner-Editable Cost Per Scheme (KES) & Scheme Title -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="uploadAmountInput" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Cost Per Scheme (KES) *
+            </label>
+            <div class="relative">
+              <span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-xs font-extrabold text-emerald-700">KES</span>
+              <input
+                id="uploadAmountInput"
+                type="number"
+                min="0"
+                step="1"
+                required
+                value="50"
+                class="w-full pl-12 pr-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-extrabold text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              />
+            </div>
+          </div>
+
+          <div>
+            <label for="uploadTitleInput" class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+              Scheme Title
+            </label>
+            <input
+              id="uploadTitleInput"
+              type="text"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm text-slate-900 bg-slate-50 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            />
+          </div>
+        </div>
+
+        <!-- Scheme File Picker / Drag-and-Drop -->
+        <div>
+          <label class="block text-xs font-extrabold uppercase tracking-wider text-slate-700 mb-1.5">
+            Scheme File *
+          </label>
+          <label
+            for="uploadFileInput"
+            id="fileDropZone"
+            class="flex flex-col items-center justify-center w-full p-5 border-2 border-dashed border-emerald-400 rounded-2xl bg-emerald-50/50 hover:bg-emerald-50 transition cursor-pointer text-center"
+          >
+            <i class="fa-solid fa-file-arrow-up text-2xl text-emerald-700 mb-1.5"></i>
+            <span id="selectedFileLabel" class="text-sm font-bold text-slate-800">
+              Select or Drop Scheme File
+            </span>
+            <input
+              id="uploadFileInput"
+              type="file"
+              required
+              accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.rtf,.odt"
+              onchange="handleFileSelectionChange(this)"
+              class="hidden"
+            />
+          </label>
+        </div>
+
+        <!-- Submit & Cancel -->
+        <div class="pt-3 border-t border-slate-100 flex items-center justify-end gap-3">
+          <button
+            type="button"
+            onclick="closeUploadModal()"
+            class="px-4 py-2.5 rounded-xl text-sm font-bold text-slate-700 bg-slate-100 hover:bg-slate-200 transition cursor-pointer"
+          >
+            Cancel
+          </button>
+          <button
+            id="submitUploadBtn"
+            type="submit"
+            class="px-6 py-2.5 rounded-xl text-sm font-extrabold text-white bg-gradient-to-r from-emerald-600 to-green-700 hover:from-emerald-500 hover:to-green-600 shadow-lg shadow-emerald-600/25 flex items-center gap-2 transition cursor-pointer"
+          >
+            <i class="fa-solid fa-upload"></i>
+            <span>Upload Scheme</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 6. FILE DETAILS, CLIENT M-PESA PAYMENT PROMPT & DELETE MODAL          -->
+  <!-- ===================================================================== -->
+  <div id="detailsModal" class="fixed inset-0 z-[1100] hidden items-center justify-center p-4 bg-slate-950/75 modal-backdrop" role="dialog" aria-modal="true">
+    <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden">
+      <div class="bg-slate-900 text-white px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i class="fa-solid fa-file-lines text-amber-400"></i>
+          <h3 id="detailsModalHeading" class="font-display font-extrabold text-sm uppercase tracking-wider">Scheme Details</h3>
+        </div>
+        <button type="button" onclick="closeDetailsModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 text-white flex items-center justify-center cursor-pointer">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div id="detailsModalBody" class="p-6 space-y-4">
+        <!-- Populated dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 7. TOAST NOTIFICATIONS (NO ALERT() USED ANYWHERE)                     -->
+  <!-- ===================================================================== -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-[1200] flex flex-col gap-2.5 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * M-PESA NUMBER CONFIGURATION
+     * =========================================================================
+     */
+    const OWNER_MPESA_NUMBER = '0721893474';
+
+    function copyMpesaNumber() {
+      const textArea = document.createElement('textarea');
+      textArea.value = OWNER_MPESA_NUMBER;
+      textArea.style.position = 'fixed';
+      textArea.style.left = '-9999px';
+      document.body.appendChild(textArea);
+      textArea.select();
+      try {
+        document.execCommand('copy');
+        showToast(`M-Pesa Number ${OWNER_MPESA_NUMBER} copied!`, 'success');
+      } catch (err) {
+        showToast(`M-Pesa Number: ${OWNER_MPESA_NUMBER}`, 'info');
+      }
+      document.body.removeChild(textArea);
+    }
+
+    /**
+     * =========================================================================
+     * KENYA COMPETENCY-BASED ASSESSMENT (CBA) CURRICULUM STRUCTURE
+     * =========================================================================
+     */
+    const CBA_CURRICULUM = {
+      primary: {
+        id: 'primary',
+        name: 'Primary School Hub',
+        shortName: 'Primary Hub',
+        grades: [
+          {
+            id: 'Grade 1',
+            level: 'Lower Primary',
+            subjects: [
+              'Mathematics Activities',
+              'English Language Activities',
+              'Kiswahili / KSL Activities',
+              'Environmental Activities',
+              'Creative Activities',
+              'Christian Religious Education (CRE)',
+              'Islamic Religious Education (IRE)',
+              'Hindu Religious Education (HRE)'
+            ]
+          },
+          {
+            id: 'Grade 2',
+            level: 'Lower Primary',
+            subjects: [
+              'Mathematics Activities',
+              'English Language Activities',
+              'Kiswahili / KSL Activities',
+              'Environmental Activities',
+              'Creative Activities',
+              'Christian Religious Education (CRE)',
+              'Islamic Religious Education (IRE)',
+              'Hindu Religious Education (HRE)'
+            ]
+          },
+          {
+            id: 'Grade 3',
+            level: 'Lower Primary',
+            subjects: [
+              'Mathematics Activities',
+              'English Language Activities',
+              'Kiswahili / KSL Activities',
+              'Environmental Activities',
+              'Creative Activities',
+              'Christian Religious Education (CRE)',
+              'Islamic Religious Education (IRE)',
+              'Hindu Religious Education (HRE)'
+            ]
+          },
+          {
+            id: 'Grade 4',
+            level: 'Upper Primary',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Science and Technology',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Creative Arts',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          },
+          {
+            id: 'Grade 5',
+            level: 'Upper Primary',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Science and Technology',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Creative Arts',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          },
+          {
+            id: 'Grade 6',
+            level: 'Upper Primary',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Science and Technology',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Creative Arts',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          }
+        ]
+      },
+      junior: {
+        id: 'junior',
+        name: 'Junior School Hub',
+        shortName: 'Junior School',
+        grades: [
+          {
+            id: 'Grade 7',
+            level: 'Junior School',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Integrated Science',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Pre-Technical Studies',
+              'Creative Arts and Sports',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          },
+          {
+            id: 'Grade 8',
+            level: 'Junior School',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Integrated Science',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Pre-Technical Studies',
+              'Creative Arts and Sports',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          },
+          {
+            id: 'Grade 9',
+            level: 'Junior School',
+            subjects: [
+              'Mathematics',
+              'English',
+              'Kiswahili / KSL',
+              'Integrated Science',
+              'Agriculture and Nutrition',
+              'Social Studies',
+              'Pre-Technical Studies',
+              'Creative Arts and Sports',
+              'CRE',
+              'IRE',
+              'HRE'
+            ]
+          }
+        ]
+      }
+    };
+
+    /**
+     * =========================================================================
+     * APPLICATION STATE (ZERO PRE-LOADED DEMO SCHEMES)
+     * =========================================================================
+     */
+    const appState = {
+      activeHub: 'primary',
+      selectedGrade: 'ALL',
+      selectedSubject: 'ALL',
+      selectedTerm: 'ALL',
+      selectedYear: 'ALL',
+      searchQuery: '',
+      schemes: [],
+      totalDownloads: 0
+    };
+
+    /**
+     * =========================================================================
+     * POPULATE ACADEMIC YEAR DROPDOWNS (2026 UP TO 2050)
+     * =========================================================================
+     */
+    function populateYearDropdowns() {
+      const startYear = 2026;
+      const endYear = 2050;
+
+      const repoYearSelect = document.getElementById('yearFilterSelect');
+      const uploadYearSelect = document.getElementById('uploadYearInput');
+
+      let filterOptions = `<option value="ALL">All Years (2026–2050)</option>`;
+      let uploadOptions = '';
+
+      for (let yr = startYear; yr <= endYear; yr++) {
+        filterOptions += `<option value="${yr}">${yr}</option>`;
+        uploadOptions += `<option value="${yr}">${yr}</option>`;
+      }
+
+      if (repoYearSelect) {
+        repoYearSelect.innerHTML = filterOptions;
+        repoYearSelect.value = appState.selectedYear;
+      }
+      if (uploadYearSelect) {
+        uploadYearSelect.innerHTML = uploadOptions;
+        uploadYearSelect.value = '2026';
+      }
+    }
+
+    /**
+     * =========================================================================
+     * INDEXEDDB STORAGE ENGINE
+     * =========================================================================
+     */
+    const DB_NAME = 'DanTheUltimateSystem_KenyaCBA_DB';
+    const DB_VERSION = 1;
+    const STORE_SCHEMES = 'schemes';
+    const STORE_META = 'meta';
+
+    function openDatabase() {
+      return new Promise((resolve, reject) => {
+        try {
+          const request = indexedDB.open(DB_NAME, DB_VERSION);
+          request.onupgradeneeded = (event) => {
+            const db = event.target.result;
+            if (!db.objectStoreNames.contains(STORE_SCHEMES)) {
+              db.createObjectStore(STORE_SCHEMES, { keyPath: 'id' });
+            }
+            if (!db.objectStoreNames.contains(STORE_META)) {
+              db.createObjectStore(STORE_META, { keyPath: 'key' });
+            }
+          };
+          request.onsuccess = () => resolve(request.result);
+          request.onerror = () => reject(request.error);
+        } catch (err) {
+          reject(err);
+        }
+      });
+    }
+
+    async function loadAllSchemesFromDB() {
+      try {
+        const db = await openDatabase();
+        return new Promise((resolve, reject) => {
+          const tx = db.transaction([STORE_SCHEMES, STORE_META], 'readonly');
+          const schemeStore = tx.objectStore(STORE_SCHEMES);
+          const metaStore = tx.objectStore(STORE_META);
+
+          const schemesReq = schemeStore.getAll();
+          const downloadsReq = metaStore.get('totalDownloads');
+
+          tx.oncomplete = () => {
+            const items = schemesReq.result || [];
+            items.sort((a, b) => b.uploadedAt - a.uploadedAt);
+            appState.schemes = items;
+            appState.totalDownloads = downloadsReq.result ? downloadsReq.result.value : 0;
+            resolve(items);
+          };
+          tx.onerror = () => reject(tx.error);
+        });
+      } catch (error) {
+        console.error('Database load error:', error);
+        appState.schemes = [];
+        return [];
+      }
+    }
+
+    async function saveSchemeToDB(schemeRecord) {
+      const db = await openDatabase();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_SCHEMES, 'readwrite');
+        const store = tx.objectStore(STORE_SCHEMES);
+        store.put(schemeRecord);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function deleteSchemeFromDB(id) {
+      const db = await openDatabase();
+      return new Promise((resolve, reject) => {
+        const tx = db.transaction(STORE_SCHEMES, 'readwrite');
+        const store = tx.objectStore(STORE_SCHEMES);
+        store.delete(id);
+        tx.oncomplete = () => resolve(true);
+        tx.onerror = () => reject(tx.error);
+      });
+    }
+
+    async function incrementDownloadCounterInDB(schemeId) {
+      appState.totalDownloads += 1;
+      const target = appState.schemes.find(s => s.id === schemeId);
+      if (target) {
+        target.downloads = (target.downloads || 0) + 1;
+      }
+
+      try {
+        const db = await openDatabase();
+        const tx = db.transaction([STORE_SCHEMES, STORE_META], 'readwrite');
+        tx.objectStore(STORE_META).put({ key: 'totalDownloads', value: appState.totalDownloads });
+        if (target) {
+          tx.objectStore(STORE_SCHEMES).put(target);
+        }
+      } catch (err) {
+        console.error('Failed updating download counter:', err);
+      }
+    }
+
+    /**
+     * =========================================================================
+     * LIVE ANIMATED KENYAN NATIONAL FLAG ON GOLDEN POST (TOP-RIGHT CORNER)
+     * =========================================================================
+     */
+    let windBoostMultiplier = 1.0;
+
+    function boostWindGust() {
+      windBoostMultiplier = 2.2;
+      showToast('Wind gust blowing across the Kenyan National Flag!', 'info');
+    }
+
+    function initKenyaFlagCanvas() {
+      const canvas = document.getElementById('kenyaFlagCanvas');
+      const container = document.getElementById('flagCanvasContainer');
+      if (!canvas || !container) return;
+
+      const ctx = canvas.getContext('2d');
+      let width = 0;
+      let height = 0;
+
+      // Offscreen high-resolution Kenyan National Flag texture (3:2 official ratio)
+      const flagTex = document.createElement('canvas');
+      const texW = 600;
+      const texH = 400;
+      flagTex.width = texW;
+      flagTex.height = texH;
+      const fCtx = flagTex.getContext('2d');
+
+      function drawOfficialKenyaFlagTexture() {
+        fCtx.clearRect(0, 0, texW, texH);
+
+        // 1. Black Stripe
+        fCtx.fillStyle = '#0B0B0B';
+        fCtx.fillRect(0, 0, texW, 120);
+
+        // 2. Upper White Fimbriation
+        fCtx.fillStyle = '#FFFFFF';
+        fCtx.fillRect(0, 120, texW, 20);
+
+        // 3. Red Stripe
+        fCtx.fillStyle = '#BB0000';
+        fCtx.fillRect(0, 140, texW, 120);
+
+        // 4. Lower White Fimbriation
+        fCtx.fillStyle = '#FFFFFF';
+        fCtx.fillRect(0, 260, texW, 20);
+
+        // 5. Green Stripe
+        fCtx.fillStyle = '#006600';
+        fCtx.fillRect(0, 280, texW, 120);
+
+        // 6. Central Maasai Shield & Two Crossed White Spears
+        const cx = texW / 2;
+        const cy = texH / 2;
+
+        fCtx.save();
+        fCtx.translate(cx, cy);
+
+        const spearAngle = 0.46;
+        [-spearAngle, spearAngle].forEach((angle) => {
+          fCtx.save();
+          fCtx.rotate(angle);
+
+          fCtx.fillStyle = '#FFFFFF';
+          fCtx.strokeStyle = '#0B0B0B';
+          fCtx.lineWidth = 2;
+          fCtx.beginPath();
+          fCtx.roundRect(-3.5, -148, 7, 296, 3);
+          fCtx.fill();
+          fCtx.stroke();
+
+          fCtx.fillStyle = '#FFFFFF';
+          fCtx.beginPath();
+          fCtx.moveTo(0, -172);
+          fCtx.quadraticCurveTo(13, -145, 0, -124);
+          fCtx.quadraticCurveTo(-13, -145, 0, -172);
+          fCtx.closePath();
+          fCtx.fill();
+          fCtx.stroke();
+
+          fCtx.beginPath();
+          fCtx.moveTo(0, -168);
+          fCtx.lineTo(0, -126);
+          fCtx.stroke();
+
+          fCtx.beginPath();
+          fCtx.moveTo(0, 162);
+          fCtx.lineTo(5, 144);
+          fCtx.lineTo(-5, 144);
+          fCtx.closePath();
+          fCtx.fill();
+          fCtx.stroke();
+
+          fCtx.restore();
+        });
+
+        const shieldH = 122;
+        const shieldW = 58;
+
+        fCtx.beginPath();
+        fCtx.moveTo(0, -shieldH);
+        fCtx.bezierCurveTo(shieldW * 1.18, -shieldH * 0.55, shieldW * 1.18, shieldH * 0.55, 0, shieldH);
+        fCtx.bezierCurveTo(-shieldW * 1.18, shieldH * 0.55, -shieldW * 1.18, -shieldH * 0.55, 0, -shieldH);
+        fCtx.closePath();
+
+        fCtx.fillStyle = '#BB0000';
+        fCtx.fill();
+
+        fCtx.save();
+        fCtx.clip();
+
+        fCtx.fillStyle = '#0B0B0B';
+        fCtx.beginPath();
+        fCtx.ellipse(-shieldW * 0.92, 0, shieldW * 0.62, shieldH * 0.72, 0, 0, Math.PI * 2);
+        fCtx.fill();
+        fCtx.strokeStyle = '#FFFFFF';
+        fCtx.lineWidth = 4;
+        fCtx.stroke();
+
+        fCtx.beginPath();
+        fCtx.ellipse(shieldW * 0.92, 0, shieldW * 0.62, shieldH * 0.72, 0, 0, Math.PI * 2);
+        fCtx.fill();
+        fCtx.stroke();
+
+        fCtx.fillStyle = '#FFFFFF';
+        fCtx.beginPath();
+        fCtx.roundRect(-3.5, -shieldH * 0.82, 7, shieldH * 0.65, 3.5);
+        fCtx.fill();
+
+        fCtx.beginPath();
+        fCtx.roundRect(-3.5, shieldH * 0.17, 7, shieldH * 0.65, 3.5);
+        fCtx.fill();
+
+        fCtx.beginPath();
+        fCtx.ellipse(0, 0, 11, 16, 0, 0, Math.PI * 2);
+        fCtx.fill();
+
+        fCtx.restore();
+
+        fCtx.strokeStyle = '#FFFFFF';
+        fCtx.lineWidth = 3.5;
+        fCtx.beginPath();
+        fCtx.moveTo(0, -shieldH);
+        fCtx.bezierCurveTo(shieldW * 1.18, -shieldH * 0.55, shieldW * 1.18, shieldH * 0.55, 0, shieldH);
+        fCtx.bezierCurveTo(-shieldW * 1.18, shieldH * 0.55, -shieldW * 1.18, -shieldH * 0.55, 0, -shieldH);
+        fCtx.closePath();
+        fCtx.stroke();
+
+        fCtx.restore();
+      }
+
+      drawOfficialKenyaFlagTexture();
+
+      function resizeCanvas() {
+        const rect = container.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        width = rect.width;
+        height = rect.height;
+        canvas.width = width * dpr;
+        canvas.height = height * dpr;
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      resizeCanvas();
+      window.addEventListener('resize', resizeCanvas);
+
+      let time = 0;
+
+      function renderFrame() {
+        ctx.clearRect(0, 0, width, height);
+
+        // Smooth decay back to continuous natural breeze
+        windBoostMultiplier += (1.0 - windBoostMultiplier) * 0.02;
+        time += 0.07 * windBoostMultiplier;
+
+        // Golden Post Geometry
+        const poleX = Math.max(24, width * 0.11);
+        const poleTopY = 18;
+        const poleBottomY = height - 6;
+        const poleWidth = 6.5;
+
+        // Golden Base Pedestal
+        const baseW = 15;
+        const baseGrad = ctx.createLinearGradient(poleX - baseW, poleBottomY - 6, poleX + baseW, poleBottomY + 4);
+        baseGrad.addColorStop(0, '#8A6314');
+        baseGrad.addColorStop(0.5, '#FDE047');
+        baseGrad.addColorStop(1, '#713F12');
+        ctx.fillStyle = baseGrad;
+        ctx.beginPath();
+        ctx.roundRect(poleX - baseW, poleBottomY - 6, baseW * 2, 9, 3);
+        ctx.fill();
+
+        // Metallic Golden Post Shaft
+        const poleGrad = ctx.createLinearGradient(poleX - poleWidth / 2, 0, poleX + poleWidth / 2, 0);
+        poleGrad.addColorStop(0, '#926815');
+        poleGrad.addColorStop(0.3, '#FEF08A');
+        poleGrad.addColorStop(0.6, '#D4AF37');
+        poleGrad.addColorStop(1, '#78500B');
+
+        ctx.fillStyle = poleGrad;
+        ctx.beginPath();
+        ctx.roundRect(poleX - poleWidth / 2, poleTopY, poleWidth, poleBottomY - poleTopY - 3, 2);
+        ctx.fill();
+
+        // Golden Collar Ring
+        ctx.fillStyle = '#FACC15';
+        ctx.fillRect(poleX - poleWidth / 2 - 1.5, poleTopY + 9, poleWidth + 3, 3);
+
+        // Flag Dimensions
+        const flagStartX = poleX + poleWidth / 2 - 0.5;
+        const flagStartY = poleTopY + 11;
+        const maxFlagW = Math.min(width - flagStartX - 18, (height - 34) * 1.5);
+        const flagH = maxFlagW * (2 / 3);
+
+        // Cloth Wave Physics (Free-Swinging in Wind)
+        const slices = 80;
+        const sliceW = maxFlagW / slices;
+        const texSliceW = texW / slices;
+        const waveAmp1 = 9.5 * windBoostMultiplier;
+        const waveAmp2 = 3.2 * windBoostMultiplier;
+
+        for (let i = 0; i < slices; i++) {
+          const progress = i / slices;
+          const easeEnvelope = Math.pow(progress, 1.22);
+
+          const primaryWave = Math.sin(progress * 5.0 - time) * waveAmp1;
+          const secondaryWave = Math.sin(progress * 9.2 - time * 1.45) * waveAmp2;
+          const verticalOffset = (primaryWave + secondaryWave) * easeEnvelope;
+
+          const xPull = Math.cos(progress * 5.0 - time) * 1.8 * easeEnvelope;
+          const drawX = flagStartX + i * sliceW + xPull;
+          const drawY = flagStartY + verticalOffset;
+
+          ctx.drawImage(
+            flagTex,
+            i * texSliceW,
+            0,
+            texSliceW + 0.8,
+            texH,
+            drawX,
+            drawY,
+            sliceW + 1.0,
+            flagH
+          );
+
+          // Wind fold highlights and shadows
+          const slope = Math.cos(progress * 5.0 - time);
+          if (slope > 0) {
+            ctx.fillStyle = `rgba(255, 255, 255, ${slope * 0.18 * easeEnvelope})`;
+            ctx.fillRect(drawX, drawY, sliceW + 1.0, flagH);
+          } else {
+            ctx.fillStyle = `rgba(0, 0, 0, ${Math.abs(slope) * 0.25 * easeEnvelope})`;
+            ctx.fillRect(drawX, drawY, sliceW + 1.0, flagH);
+          }
+        }
+
+        // Golden Halyard Ties
+        ctx.strokeStyle = '#FDE047';
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(poleX + poleWidth / 2, flagStartY + 2);
+        ctx.lineTo(flagStartX + 2, flagStartY + 2);
+        ctx.moveTo(poleX + poleWidth / 2, flagStartY + flagH - 2);
+        ctx.lineTo(flagStartX + 2, flagStartY + flagH - 2);
+        ctx.stroke();
+
+        // Gleaming Golden Finial Sphere on Top of Golden Post
+        const finialR = 7.5;
+        const finialGrad = ctx.createRadialGradient(poleX - 2, poleTopY - 4, 1, poleX, poleTopY - 3, finialR + 1);
+        finialGrad.addColorStop(0, '#FEF9C3');
+        finialGrad.addColorStop(0.45, '#FACC15');
+        finialGrad.addColorStop(1, '#854D0E');
+        ctx.fillStyle = finialGrad;
+        ctx.beginPath();
+        ctx.arc(poleX, poleTopY - 3, finialR, 0, Math.PI * 2);
+        ctx.fill();
+
+        requestAnimationFrame(renderFrame);
+      }
+
+      renderFrame();
+    }
+
+    /**
+     * =========================================================================
+     * PORTAL NAVIGATION & FILTER CONTROLLERS
+     * =========================================================================
+     */
+    function scrollToClientPortal() {
+      const section = document.getElementById('clientDownloadSection');
+      const stickyHeader = document.querySelector('div.sticky');
+      if (section) {
+        const headerOffset = stickyHeader ? stickyHeader.offsetHeight + 16 : 0;
+        const targetPosition = section.getBoundingClientRect().top + window.scrollY - headerOffset;
+        window.scrollTo({ top: Math.max(0, targetPosition), behavior: 'smooth' });
+      }
+    }
+
+    function selectHub(hubKey) {
+      appState.activeHub = hubKey;
+      appState.selectedGrade = 'ALL';
+      appState.selectedSubject = 'ALL';
+      renderAllViews();
+    }
+
+    function selectGrade(gradeId) {
+      appState.selectedGrade = gradeId;
+      if (gradeId !== 'ALL') {
+        const gradeObj = CBA_CURRICULUM[appState.activeHub].grades.find(g => g.id === gradeId);
+        if (gradeObj && appState.selectedSubject !== 'ALL' && !gradeObj.subjects.includes(appState.selectedSubject)) {
+          appState.selectedSubject = 'ALL';
+        }
+      }
+      renderAllViews();
+    }
+
+    function selectSubject(subjectName) {
+      appState.selectedSubject = subjectName;
+      renderAllViews();
+    }
+
+    function selectYear(yearValue) {
+      appState.selectedYear = yearValue;
+      const repoYearSelect = document.getElementById('yearFilterSelect');
+      if (repoYearSelect) repoYearSelect.value = yearValue;
+      renderAllViews();
+    }
+
+    function selectTerm(termValue) {
+      appState.selectedTerm = termValue;
+      renderAllViews();
+    }
+
+    function handleSearchInput(query) {
+      appState.searchQuery = query.trim().toLowerCase();
+      renderSchemesRepository();
+    }
+
+    function resetAllFilters() {
+      appState.selectedGrade = 'ALL';
+      appState.selectedSubject = 'ALL';
+      appState.selectedTerm = 'ALL';
+      appState.selectedYear = 'ALL';
+      appState.searchQuery = '';
+      const searchEl = document.getElementById('searchSchemesInput');
+      const termEl = document.getElementById('termFilterSelect');
+      const repoYearEl = document.getElementById('yearFilterSelect');
+      if (searchEl) searchEl.value = '';
+      if (termEl) termEl.value = 'ALL';
+      if (repoYearEl) repoYearEl.value = 'ALL';
+      renderAllViews();
+    }
+
+    /**
+     * =========================================================================
+     * RENDERING FUNCTIONS
+     * =========================================================================
+     */
+    function renderAllViews() {
+      updateStatsAndBadges();
+      renderHubCards();
+      renderGradePortals();
+      renderLearningAreasChips();
+      renderSchemesRepository();
+      updateFilterSummaryText();
+    }
+
+    function updateStatsAndBadges() {
+      const total = appState.schemes.length;
+      const primaryCount = appState.schemes.filter(s => s.hub === 'primary').length;
+      const juniorCount = appState.schemes.filter(s => s.hub === 'junior').length;
+
+      document.getElementById('statTotalSchemes').textContent = total;
+      document.getElementById('statTotalDownloads').textContent = appState.totalDownloads;
+
+      document.getElementById('hubPrimaryBadgeCount').textContent = `${primaryCount} ${primaryCount === 1 ? 'Scheme' : 'Schemes'}`;
+      document.getElementById('hubJuniorBadgeCount').textContent = `${juniorCount} ${juniorCount === 1 ? 'Scheme' : 'Schemes'}`;
+    }
+
+    function renderHubCards() {
+      const primaryCard = document.getElementById('hubPrimaryCard');
+      const juniorCard = document.getElementById('hubJuniorCard');
+      const primaryInd = document.getElementById('hubPrimaryActiveIndicator');
+      const juniorInd = document.getElementById('hubJuniorActiveIndicator');
+
+      if (appState.activeHub === 'primary') {
+        primaryCard.className = 'text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-md hover:shadow-xl cursor-pointer border-emerald-600 ring-4 ring-emerald-600/10';
+        primaryInd.innerHTML = '<i class="fa-solid fa-circle-check"></i> Active Hub';
+        primaryInd.className = 'mt-2 text-xs font-bold text-emerald-600 flex items-center justify-end gap-1';
+
+        juniorCard.className = 'text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-sm hover:shadow-xl cursor-pointer border-slate-200 hover:border-red-600/60';
+        juniorInd.innerHTML = '<span>Open Hub</span> <i class="fa-solid fa-arrow-right"></i>';
+        juniorInd.className = 'mt-2 text-xs font-bold text-slate-400 flex items-center justify-end gap-1';
+      } else {
+        juniorCard.className = 'text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-md hover:shadow-xl cursor-pointer border-red-700 ring-4 ring-red-700/10';
+        juniorInd.innerHTML = '<i class="fa-solid fa-circle-check"></i> Active Hub';
+        juniorInd.className = 'mt-2 text-xs font-bold text-red-700 flex items-center justify-end gap-1';
+
+        primaryCard.className = 'text-left group relative rounded-3xl p-5 sm:p-6 transition-all duration-200 border-2 bg-white shadow-sm hover:shadow-xl cursor-pointer border-slate-200 hover:border-emerald-600/60';
+        primaryInd.innerHTML = '<span>Open Hub</span> <i class="fa-solid fa-arrow-right"></i>';
+        primaryInd.className = 'mt-2 text-xs font-bold text-slate-400 flex items-center justify-end gap-1';
+      }
+    }
+
+    function renderGradePortals() {
+      const hubObj = CBA_CURRICULUM[appState.activeHub];
+      const heading = document.getElementById('gradePortalHeading');
+      const grid = document.getElementById('gradePortalsGrid');
+
+      heading.textContent = appState.activeHub === 'primary'
+        ? 'Primary Hub Grade Portals (Grades 1 – 6)'
+        : 'Junior School Hub Grade Portals (Grades 7 – 9)';
+
+      grid.className = appState.activeHub === 'primary'
+        ? 'grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-7 gap-3'
+        : 'grid grid-cols-2 sm:grid-cols-4 gap-3';
+
+      const isAllSelected = appState.selectedGrade === 'ALL';
+      const hubSchemesCount = appState.schemes.filter(s => s.hub === appState.activeHub).length;
+
+      let html = `
+        <button
+          type="button"
+          onclick="selectGrade('ALL')"
+          class="p-3.5 rounded-2xl border-2 text-left transition cursor-pointer flex flex-col justify-between ${
+            isAllSelected
+              ? 'border-slate-900 bg-slate-900 text-white shadow-md'
+              : 'border-slate-200 bg-slate-50 hover:border-slate-400 text-slate-800'
+          }"
+        >
+          <div class="text-[10px] font-bold uppercase tracking-wider ${isAllSelected ? 'text-amber-400' : 'text-slate-500'}">
+            All Levels
+          </div>
+          <div class="font-display font-extrabold text-base mt-0.5">All Grades</div>
+          <div class="text-xs mt-2 font-semibold ${isAllSelected ? 'text-slate-300' : 'text-slate-500'}">
+            ${hubSchemesCount} ${hubSchemesCount === 1 ? 'Scheme' : 'Schemes'}
+          </div>
+        </button>
+      `;
+
+      hubObj.grades.forEach((g) => {
+        const count = appState.schemes.filter(s => s.hub === appState.activeHub && s.grade === g.id).length;
+        const active = appState.selectedGrade === g.id;
+        const activeClasses = appState.activeHub === 'primary'
+          ? 'border-emerald-600 bg-emerald-600 text-white shadow-md'
+          : 'border-red-700 bg-red-700 text-white shadow-md';
+
+        html += `
+          <button
+            type="button"
+            onclick="selectGrade('${g.id}')"
+            class="p-3.5 rounded-2xl border-2 text-left transition cursor-pointer flex flex-col justify-between ${
+              active
+                ? activeClasses
+                : 'border-slate-200 bg-white hover:border-slate-400 text-slate-900'
+            }"
+          >
+            <div class="text-[10px] font-bold uppercase tracking-wider ${active ? 'text-white/80' : 'text-slate-400'}">
+              ${g.level}
+            </div>
+            <div class="font-display font-extrabold text-base mt-0.5">${g.id}</div>
+            <div class="text-xs mt-2 font-semibold ${active ? 'text-white' : 'text-slate-600'}">
+              ${count} ${count === 1 ? 'Scheme' : 'Schemes'}
+            </div>
+          </button>
+        `;
+      });
+
+      grid.innerHTML = html;
+    }
+
+    function renderLearningAreasChips() {
+      const container = document.getElementById('learningAreasContainer');
+      const hubObj = CBA_CURRICULUM[appState.activeHub];
+
+      const subjectSet = new Set();
+      if (appState.selectedGrade === 'ALL') {
+        hubObj.grades.forEach(g => g.subjects.forEach(sub => subjectSet.add(sub)));
+      } else {
+        const gradeObj = hubObj.grades.find(g => g.id === appState.selectedGrade);
+        if (gradeObj) {
+          gradeObj.subjects.forEach(sub => subjectSet.add(sub));
+        }
+      }
+
+      const subjects = Array.from(subjectSet);
+      const isAllSub = appState.selectedSubject === 'ALL';
+
+      let html = `
+        <button
+          type="button"
+          onclick="selectSubject('ALL')"
+          class="px-3.5 py-2 rounded-xl text-xs font-extrabold transition cursor-pointer border ${
+            isAllSub
+              ? 'bg-slate-900 text-white border-slate-900 shadow-sm'
+              : 'bg-slate-100 text-slate-700 border-slate-200 hover:bg-slate-200'
+          }"
+        >
+          All Subjects
+        </button>
+      `;
+
+      subjects.forEach((sub) => {
+        const count = appState.schemes.filter(s =>
+          s.hub === appState.activeHub &&
+          (appState.selectedGrade === 'ALL' || s.grade === appState.selectedGrade) &&
+          s.subject === sub
+        ).length;
+
+        const isActive = appState.selectedSubject === sub;
+        const activeBtnStyle = appState.activeHub === 'primary'
+          ? 'bg-emerald-700 text-white border-emerald-700 shadow-sm'
+          : 'bg-red-700 text-white border-red-700 shadow-sm';
+
+        html += `
+          <button
+            type="button"
+            onclick="selectSubject('${sub.replace(/'/g, "\\'")}')"
+            class="px-3.5 py-2 rounded-xl text-xs font-bold transition cursor-pointer border inline-flex items-center gap-1.5 ${
+              isActive
+                ? activeBtnStyle
+                : 'bg-white text-slate-700 border-slate-200 hover:border-slate-400'
+            }"
+          >
+            <span>${sub}</span>
+            <span class="px-1.5 py-0.5 rounded-md text-[10px] font-extrabold ${
+              isActive ? 'bg-white/20 text-white' : 'bg-slate-100 text-slate-600'
+            }">${count}</span>
+          </button>
+        `;
+      });
+
+      container.innerHTML = html;
+    }
+
+    function updateFilterSummaryText() {
+      const summaryEl = document.getElementById('activeFilterSummary');
+      const hubName = CBA_CURRICULUM[appState.activeHub].name;
+      const gradeTxt = appState.selectedGrade === 'ALL'
+        ? (appState.activeHub === 'primary' ? 'All Grades (1–6)' : 'All Grades (7–9)')
+        : appState.selectedGrade;
+      const subTxt = appState.selectedSubject === 'ALL' ? 'All Subjects' : appState.selectedSubject;
+      const yearTxt = appState.selectedYear === 'ALL' ? 'All Years (2026–2050)' : `Year ${appState.selectedYear}`;
+      const termTxt = appState.selectedTerm === 'ALL' ? 'All Terms' : appState.selectedTerm;
+
+      summaryEl.textContent = `${hubName} • ${gradeTxt} • ${subTxt} • ${yearTxt} • ${termTxt}`;
+    }
+
+    function renderSchemesRepository() {
+      const container = document.getElementById('schemesListContainer');
+
+      const filtered = appState.schemes.filter((item) => {
+        if (item.hub !== appState.activeHub) return false;
+        if (appState.selectedGrade !== 'ALL' && item.grade !== appState.selectedGrade) return false;
+        if (appState.selectedSubject !== 'ALL' && item.subject !== appState.selectedSubject) return false;
+        if (appState.selectedYear !== 'ALL' && String(item.year) !== String(appState.selectedYear)) return false;
+        if (appState.selectedTerm !== 'ALL' && item.term !== appState.selectedTerm) return false;
+        if (appState.searchQuery) {
+          const hay = `${item.title} ${item.subject} ${item.grade} ${item.year} ${item.fileName}`.toLowerCase();
+          if (!hay.includes(appState.searchQuery)) return false;
+        }
+        return true;
+      });
+
+      if (filtered.length === 0) {
+        const hasAnyInSystem = appState.schemes.length > 0;
+        const targetLabel = appState.selectedGrade !== 'ALL'
+          ? appState.selectedGrade
+          : CBA_CURRICULUM[appState.activeHub].shortName;
+
+        container.innerHTML = `
+          <div class="rounded-3xl border-2 border-dashed border-slate-300 bg-slate-50/70 p-8 sm:p-10 text-center max-w-lg mx-auto my-2">
+            <div class="w-14 h-14 rounded-2xl bg-slate-900 text-amber-400 flex items-center justify-center text-xl mx-auto mb-3 shadow">
+              <i class="fa-solid fa-folder-open"></i>
+            </div>
+            <h4 class="font-display font-extrabold text-base sm:text-lg text-slate-900">
+              No Schemes Uploaded Yet
+            </h4>
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-3">
+              <button
+                type="button"
+                onclick="openUploadModalWithPreset()"
+                class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-emerald-600 to-green-700 hover:from-emerald-500 hover:to-green-600 text-white text-xs sm:text-sm font-extrabold shadow-md inline-flex items-center gap-2 transition cursor-pointer"
+              >
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <span>Upload Scheme for ${escapeHtml(targetLabel)}</span>
+              </button>
+              ${
+                hasAnyInSystem
+                  ? `<button
+                      type="button"
+                      onclick="resetAllFilters()"
+                      class="px-4 py-2.5 rounded-xl bg-white border border-slate-300 hover:bg-slate-100 text-slate-800 text-xs sm:text-sm font-bold inline-flex items-center gap-2 transition cursor-pointer"
+                    >
+                      <span>Reset Filters</span>
+                    </button>`
+                  : ''
+              }
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      let cardsHtml = '<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">';
+
+      filtered.forEach((scheme) => {
+        const badgeColor = scheme.hub === 'primary'
+          ? 'bg-emerald-100 text-emerald-800 border-emerald-200'
+          : 'bg-red-100 text-red-800 border-red-200';
+
+        const fileExt = (scheme.fileName.split('.').pop() || 'FILE').toUpperCase();
+        const fileIcon = getFileIconClass(fileExt);
+        const formattedDate = new Date(scheme.uploadedAt).toLocaleDateString('en-KE', {
+          day: 'numeric',
+          month: 'short',
+          year: 'numeric'
+        });
+
+        const cost = Number(scheme.amount) || 0;
+        const costBadgeHtml = cost <= 0
+          ? `<span class="px-2.5 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-xs font-extrabold">FREE</span>`
+          : `<span class="px-2.5 py-0.5 rounded-md bg-amber-100 text-amber-900 border border-amber-300 text-xs font-extrabold">KES ${cost}</span>`;
+
+        cardsHtml += `
+          <article class="bg-white rounded-2xl border border-slate-200 hover:border-emerald-500/70 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between overflow-hidden group">
+            <div class="p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2 flex-wrap">
+                <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold border ${badgeColor}">
+                  ${escapeHtml(scheme.grade)} • ${escapeHtml(scheme.term)} (${escapeHtml(String(scheme.year))})
+                </span>
+                ${costBadgeHtml}
+              </div>
+
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-xs font-bold text-emerald-700 uppercase tracking-wide">
+                    ${escapeHtml(scheme.subject)}
+                  </span>
+                  <span class="px-2 py-0.5 rounded-md bg-slate-100 text-slate-700 text-[10px] font-extrabold">
+                    ${escapeHtml(fileExt)} • ${formatBytes(scheme.fileSize)}
+                  </span>
+                </div>
+                <h4 class="font-display font-extrabold text-base text-slate-900 mt-1 line-clamp-2 group-hover:text-emerald-800 transition">
+                  ${escapeHtml(scheme.title)}
+                </h4>
+              </div>
+
+              <!-- Visible M-Pesa Payment Info for Clients -->
+              <div class="px-3 py-2 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between text-xs">
+                <span class="font-bold text-emerald-900">
+                  M-Pesa: <strong>${OWNER_MPESA_NUMBER}</strong>
+                </span>
+                <span class="font-extrabold text-emerald-800">
+                  ${cost <= 0 ? 'KES 0' : `KES ${cost}`}
+                </span>
+              </div>
+
+              <div class="pt-2 border-t border-slate-100 flex items-center justify-between text-[11px] text-slate-500">
+                <span class="truncate max-w-[170px] flex items-center gap-1.5 font-medium" title="${escapeHtml(scheme.fileName)}">
+                  <i class="${fileIcon}"></i>
+                  ${escapeHtml(scheme.fileName)}
+                </span>
+                <span>${formattedDate}</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-50 px-5 py-3.5 border-t border-slate-200/80 flex items-center gap-2">
+              <button
+                type="button"
+                onclick="initiateClientDownload('${scheme.id}')"
+                class="flex-grow py-2.5 px-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-extrabold flex items-center justify-center gap-2 shadow-sm transition cursor-pointer active:scale-95"
+              >
+                <i class="fa-solid fa-download"></i>
+                <span>${cost <= 0 ? 'Download Scheme' : `Download (KES ${cost})`}</span>
+              </button>
+
+              <button
+                type="button"
+                onclick="openDetailsModal('${scheme.id}')"
+                title="View Details"
+                class="p-2.5 rounded-xl bg-white hover:bg-slate-200 text-slate-700 border border-slate-300 text-xs font-bold transition cursor-pointer"
+              >
+                <i class="fa-solid fa-eye"></i>
+              </button>
+
+              <button
+                type="button"
+                onclick="promptDeleteScheme('${scheme.id}')"
+                title="Delete Scheme"
+                class="p-2.5 rounded-xl bg-white hover:bg-red-50 text-red-600 border border-slate-300 hover:border-red-300 text-xs font-bold transition cursor-pointer"
+              >
+                <i class="fa-solid fa-trash-can"></i>
+              </button>
+            </div>
+          </article>
+        `;
+      });
+
+      cardsHtml += '</div>';
+      container.innerHTML = cardsHtml;
+    }
+
+    /**
+     * =========================================================================
+     * OWNER UPLOAD PORTAL MODAL LOGIC (OWNER SETS COST PER SCHEME IN KES)
+     * =========================================================================
+     */
+    function openUploadModal() {
+      const modal = document.getElementById('uploadModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      syncUploadFormGradesAndSubjects();
+    }
+
+    function openUploadModalWithPreset() {
+      const modal = document.getElementById('uploadModal');
+      const hubSelect = document.getElementById('uploadHubSelect');
+      hubSelect.value = appState.activeHub;
+
+      syncUploadFormGradesAndSubjects();
+
+      const gradeSelect = document.getElementById('uploadGradeSelect');
+      if (appState.selectedGrade !== 'ALL') {
+        gradeSelect.value = appState.selectedGrade;
+        syncUploadFormSubjectsOnly();
+      }
+
+      const subjectSelect = document.getElementById('uploadSubjectSelect');
+      if (appState.selectedSubject !== 'ALL') {
+        subjectSelect.value = appState.selectedSubject;
+      }
+
+      const termSelect = document.getElementById('uploadTermSelect');
+      if (appState.selectedTerm !== 'ALL') {
+        termSelect.value = appState.selectedTerm;
+      }
+
+      const yearSelect = document.getElementById('uploadYearInput');
+      if (yearSelect) {
+        yearSelect.value = appState.selectedYear !== 'ALL' ? appState.selectedYear : '2026';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeUploadModal() {
+      const modal = document.getElementById('uploadModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function syncUploadFormGradesAndSubjects() {
+      const hubKey = document.getElementById('uploadHubSelect').value;
+      const gradeSelect = document.getElementById('uploadGradeSelect');
+      const grades = CBA_CURRICULUM[hubKey].grades;
+
+      gradeSelect.innerHTML = grades
+        .map(g => `<option value="${g.id}">${g.id}</option>`)
+        .join('');
+
+      syncUploadFormSubjectsOnly();
+    }
+
+    function syncUploadFormSubjectsOnly() {
+      const hubKey = document.getElementById('uploadHubSelect').value;
+      const gradeId = document.getElementById('uploadGradeSelect').value;
+      const subjectSelect = document.getElementById('uploadSubjectSelect');
+
+      const gradeObj = CBA_CURRICULUM[hubKey].grades.find(g => g.id === gradeId) || CBA_CURRICULUM[hubKey].grades[0];
+      subjectSelect.innerHTML = gradeObj.subjects
+        .map(sub => `<option value="${escapeHtml(sub)}">${escapeHtml(sub)}</option>`)
+        .join('');
+    }
+
+    function handleFileSelectionChange(input) {
+      const label = document.getElementById('selectedFileLabel');
+      const titleInput = document.getElementById('uploadTitleInput');
+
+      if (input.files && input.files.length > 0) {
+        const file = input.files[0];
+        label.textContent = `${file.name} (${formatBytes(file.size)})`;
+
+        if (!titleInput.value.trim()) {
+          const cleanName = file.name.replace(/\.[^/.]+$/, '');
+          titleInput.value = cleanName;
+        }
+      } else {
+        label.textContent = 'Select or Drop Scheme File';
+      }
+    }
+
+    async function handleSchemeUploadSubmit(event) {
+      event.preventDefault();
+
+      const hub = document.getElementById('uploadHubSelect').value;
+      const grade = document.getElementById('uploadGradeSelect').value;
+      const subject = document.getElementById('uploadSubjectSelect').value;
+      const term = document.getElementById('uploadTermSelect').value;
+      const year = document.getElementById('uploadYearInput').value;
+      const amountRaw = document.getElementById('uploadAmountInput').value;
+      const amount = Math.max(0, Math.round(Number(amountRaw) || 0));
+      const fileInput = document.getElementById('uploadFileInput');
+
+      if (!fileInput.files || fileInput.files.length === 0) {
+        showToast('Please select a scheme file.', 'error');
+        return;
+      }
+
+      const file = fileInput.files[0];
+      const rawTitle = document.getElementById('uploadTitleInput').value.trim();
+      const title = rawTitle || file.name.replace(/\.[^/.]+$/, '');
+
+      const submitBtn = document.getElementById('submitUploadBtn');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> <span>Uploading...</span>';
+
+      try {
+        const arrayBuffer = await file.arrayBuffer();
+
+        const newScheme = {
+          id: 'scheme_' + Date.now() + '_' + Math.random().toString(36).substring(2, 8),
+          hub,
+          grade,
+          subject,
+          term,
+          year,
+          amount,
+          title,
+          fileName: file.name,
+          fileType: file.type || 'application/octet-stream',
+          fileSize: file.size,
+          fileData: arrayBuffer,
+          uploadedAt: Date.now(),
+          downloads: 0
+        };
+
+        await saveSchemeToDB(newScheme);
+        appState.schemes.unshift(newScheme);
+
+        appState.activeHub = hub;
+        appState.selectedGrade = grade;
+        appState.selectedSubject = 'ALL';
+        appState.selectedTerm = 'ALL';
+        appState.selectedYear = String(year);
+
+        const repoYearEl = document.getElementById('yearFilterSelect');
+        if (repoYearEl) repoYearEl.value = String(year);
+
+        renderAllViews();
+
+        document.getElementById('schemeUploadForm').reset();
+        document.getElementById('uploadYearInput').value = String(year);
+        document.getElementById('uploadAmountInput').value = '50';
+        document.getElementById('selectedFileLabel').textContent = 'Select or Drop Scheme File';
+        closeUploadModal();
+
+        showToast(`Uploaded "${title}" (KES ${amount})`, 'success');
+      } catch (err) {
+        console.error('Upload error:', err);
+        showToast('Upload failed. Try again.', 'error');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i class="fa-solid fa-upload"></i> <span>Upload Scheme</span>';
+      }
+    }
+
+    /**
+     * =========================================================================
+     * CLIENT M-PESA PAYMENT INITIATION & REAL FILE DOWNLOAD LOGIC
+     * =========================================================================
+     */
+    function initiateClientDownload(schemeId) {
+      const scheme = appState.schemes.find(s => s.id === schemeId);
+      if (!scheme || !scheme.fileData) {
+        showToast('File not found.', 'error');
+        return;
+      }
+
+      const cost = Number(scheme.amount) || 0;
+      if (cost <= 0) {
+        downloadSchemeFile(schemeId);
+        return;
+      }
+
+      const modal = document.getElementById('detailsModal');
+      const heading = document.getElementById('detailsModalHeading');
+      const body = document.getElementById('detailsModalBody');
+
+      heading.textContent = 'M-Pesa Payment Initiation';
+      body.innerHTML = `
+        <div class="space-y-4">
+          <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 space-y-2">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-emerald-800">
+              Send M-Pesa Before Download
+            </div>
+            <div class="flex items-center justify-between pt-1">
+              <span class="text-xs font-semibold text-slate-600">M-Pesa Number:</span>
+              <div class="flex items-center gap-2">
+                <strong class="text-base font-black text-slate-950 tracking-wider">${OWNER_MPESA_NUMBER}</strong>
+                <button
+                  type="button"
+                  onclick="copyMpesaNumber()"
+                  class="px-2.5 py-1 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white text-[11px] font-bold cursor-pointer"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600">Amount Required:</span>
+              <strong class="text-base font-black text-emerald-700">KES ${cost}</strong>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-semibold text-slate-600">Recipient:</span>
+              <strong class="text-xs font-extrabold text-slate-900">DAN THE ULTIMATE SYSTEM</strong>
+            </div>
+          </div>
+
+          <div class="text-xs text-slate-700 font-medium">
+            Scheme: <strong>${escapeHtml(scheme.title)}</strong> (${escapeHtml(scheme.grade)} • ${escapeHtml(scheme.subject)})
+          </div>
+
+          <div class="pt-2 flex items-center justify-end gap-3">
+            <button
+              type="button"
+              onclick="closeDetailsModal()"
+              class="px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 cursor-pointer"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              onclick="closeDetailsModal(); downloadSchemeFile('${scheme.id}');"
+              class="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white flex items-center gap-2 shadow-md cursor-pointer"
+            >
+              <i class="fa-solid fa-download"></i>
+              <span>I Have Sent KES ${cost} — Download</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    async function downloadSchemeFile(schemeId) {
+      const scheme = appState.schemes.find(s => s.id === schemeId);
+      if (!scheme || !scheme.fileData) {
+        showToast('File not found.', 'error');
+        return;
+      }
+
+      try {
+        const blob = new Blob([scheme.fileData], { type: scheme.fileType });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = scheme.fileName;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        setTimeout(() => URL.revokeObjectURL(url), 1500);
+
+        await incrementDownloadCounterInDB(schemeId);
+        updateStatsAndBadges();
+        showToast(`Downloading ${scheme.fileName}`, 'success');
+      } catch (err) {
+        console.error('Download error:', err);
+        showToast('Download failed.', 'error');
+      }
+    }
+
+    function openDetailsModal(schemeId) {
+      const scheme = appState.schemes.find(s => s.id === schemeId);
+      if (!scheme) return;
+
+      const modal = document.getElementById('detailsModal');
+      const heading = document.getElementById('detailsModalHeading');
+      const body = document.getElementById('detailsModalBody');
+      const hubTitle = CBA_CURRICULUM[scheme.hub].name;
+      const uploadedDate = new Date(scheme.uploadedAt).toLocaleString('en-KE');
+      const cost = Number(scheme.amount) || 0;
+
+      heading.textContent = 'Scheme Details';
+      body.innerHTML = `
+        <div class="space-y-3">
+          <div class="flex items-center gap-2 flex-wrap">
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+              ${escapeHtml(hubTitle)}
+            </span>
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-slate-900 text-amber-400">
+              ${escapeHtml(scheme.grade)} • ${escapeHtml(scheme.term)} (${escapeHtml(String(scheme.year))})
+            </span>
+            <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-900">
+              ${cost <= 0 ? 'FREE' : `KES ${cost}`}
+            </span>
+          </div>
+
+          <h4 class="font-display font-extrabold text-lg text-slate-900">
+            ${escapeHtml(scheme.title)}
+          </h4>
+
+          <div class="bg-slate-50 rounded-2xl p-4 border border-slate-200 space-y-2 text-xs">
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">Subject:</span>
+              <span class="font-extrabold text-slate-900">${escapeHtml(scheme.subject)}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">Cost Per Scheme:</span>
+              <span class="font-extrabold text-emerald-700">${cost <= 0 ? 'FREE' : `KES ${cost} (M-Pesa: ${OWNER_MPESA_NUMBER})`}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">File Name:</span>
+              <span class="font-bold text-slate-800">${escapeHtml(scheme.fileName)}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">File Size:</span>
+              <span class="font-bold text-slate-800">${formatBytes(scheme.fileSize)}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">Uploaded:</span>
+              <span class="font-bold text-slate-800">${uploadedDate}</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-500 font-semibold">Downloads:</span>
+              <span class="font-extrabold text-emerald-700">${scheme.downloads || 0}</span>
+            </div>
+          </div>
+
+          <div class="pt-2 flex items-center justify-end gap-3">
+            <button
+              type="button"
+              onclick="closeDetailsModal()"
+              class="px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 cursor-pointer"
+            >
+              Close
+            </button>
+            <button
+              type="button"
+              onclick="closeDetailsModal(); initiateClientDownload('${scheme.id}');"
+              class="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-emerald-600 hover:bg-emerald-700 text-white flex items-center gap-2 shadow-md cursor-pointer"
+            >
+              <i class="fa-solid fa-download"></i>
+              <span>${cost <= 0 ? 'Download' : `Download (KES ${cost})`}</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeDetailsModal() {
+      const modal = document.getElementById('detailsModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function promptDeleteScheme(schemeId) {
+      const scheme = appState.schemes.find(s => s.id === schemeId);
+      if (!scheme) return;
+
+      const modal = document.getElementById('detailsModal');
+      const heading = document.getElementById('detailsModalHeading');
+      const body = document.getElementById('detailsModalBody');
+
+      heading.textContent = 'Delete Scheme';
+      body.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex items-center gap-3 text-red-700">
+            <div class="w-10 h-10 rounded-2xl bg-red-100 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h4 class="font-display font-extrabold text-base text-slate-900">Delete Scheme?</h4>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs text-red-900 font-semibold">
+            "${escapeHtml(scheme.title)}" (${escapeHtml(scheme.grade)} • ${escapeHtml(scheme.subject)})
+          </div>
+
+          <div class="flex items-center justify-end gap-3 pt-1">
+            <button
+              type="button"
+              onclick="closeDetailsModal()"
+              class="px-4 py-2.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 text-slate-800 cursor-pointer"
+            >
+              Cancel
+            </button>
+            <button
+              type="button"
+              onclick="confirmDeleteScheme('${scheme.id}')"
+              class="px-5 py-2.5 rounded-xl text-xs font-extrabold bg-red-600 hover:bg-red-700 text-white flex items-center gap-2 cursor-pointer"
+            >
+              <i class="fa-solid fa-trash-can"></i>
+              <span>Delete</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    async function confirmDeleteScheme(schemeId) {
+      try {
+        await deleteSchemeFromDB(schemeId);
+        appState.schemes = appState.schemes.filter(s => s.id !== schemeId);
+        closeDetailsModal();
+        renderAllViews();
+        showToast('Scheme deleted.', 'info');
+      } catch (err) {
+        console.error('Delete error:', err);
+        showToast('Failed to delete scheme.', 'error');
+      }
+    }
+
+    /**
+     * =========================================================================
+     * DRAG AND DROP SUPPORT ON FILE ZONE
+     * =========================================================================
+     */
+    function initFileDropZone() {
+      const dropZone = document.getElementById('fileDropZone');
+      const fileInput = document.getElementById('uploadFileInput');
+      if (!dropZone || !fileInput) return;
+
+      ['dragenter', 'dragover'].forEach(evtName => {
+        dropZone.addEventListener(evtName, (e) => {
+          e.preventDefault();
+          dropZone.classList.add('border-emerald-700', 'bg-emerald-100/70');
+        });
+      });
+
+      ['dragleave', 'drop'].forEach(evtName => {
+        dropZone.addEventListener(evtName, (e) => {
+          e.preventDefault();
+          dropZone.classList.remove('border-emerald-700', 'bg-emerald-100/70');
+        });
+      });
+
+      dropZone.addEventListener('drop', (e) => {
+        if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length > 0) {
+          fileInput.files = e.dataTransfer.files;
+          handleFileSelectionChange(fileInput);
+        }
+      });
+    }
+
+    /**
+     * =========================================================================
+     * UTILITY HELPERS & TOAST NOTIFICATIONS
+     * =========================================================================
+     */
+    function formatBytes(bytes) {
+      if (!bytes || bytes === 0) return '0 B';
+      const k = 1024;
+      const sizes = ['B', 'KB', 'MB', 'GB'];
+      const i = Math.floor(Math.log(bytes) / Math.log(k));
+      return parseFloat((bytes / Math.pow(k, i)).toFixed(1)) + ' ' + sizes[i];
+    }
+
+    function getFileIconClass(ext) {
+      if (ext === 'PDF') return 'fa-solid fa-file-pdf text-red-600';
+      if (ext === 'DOC' || ext === 'DOCX') return 'fa-solid fa-file-word text-blue-600';
+      if (ext === 'XLS' || ext === 'XLSX') return 'fa-solid fa-file-excel text-emerald-600';
+      if (ext === 'PPT' || ext === 'PPTX') return 'fa-solid fa-file-powerpoint text-orange-600';
+      return 'fa-solid fa-file-lines text-slate-600';
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function showToast(message, type = 'info') {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+
+      const styles = {
+        success: 'bg-slate-900 border-emerald-500 text-white',
+        error: 'bg-red-950 border-red-500 text-white',
+        info: 'bg-slate-900 border-amber-400 text-white'
+      };
+      const icons = {
+        success: 'fa-solid fa-circle-check text-emerald-400',
+        error: 'fa-solid fa-circle-exclamation text-red-400',
+        info: 'fa-solid fa-circle-info text-amber-400'
+      };
+
+      toast.className = `pointer-events-auto flex items-center gap-3 px-4 py-3 rounded-2xl border shadow-2xl text-xs font-bold transition-all duration-300 ${styles[type] || styles.info}`;
+      toast.innerHTML = `
+        <i class="${icons[type] || icons.info} text-base"></i>
+        <span class="leading-snug">${escapeHtml(message)}</span>
+      `;
+
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.style.opacity = '0';
+        toast.style.transform = 'translateY(8px)';
+        setTimeout(() => toast.remove(), 300);
+      }, 3200);
+    }
+
+    /**
+     * =========================================================================
+     * BOOTSTRAP ON WINDOW LOAD
+     * =========================================================================
+     */
+    window.onload = async function () {
+      populateYearDropdowns();
+      initKenyaFlagCanvas();
+      initFileDropZone();
+      await loadAllSchemesFromDB();
+      renderAllViews();
+    };
+  </script>
+</body>
+</html>
